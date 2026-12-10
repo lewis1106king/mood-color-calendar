@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="하루 한 줄을 적으면 그 날의 감정이 색이 됩니다. 기록은 이 브라우저 안에만 남습니다." />
+    <meta name="theme-color" content="#f6f1e8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="감정 달력" />
+    <link rel="icon" href="/mood-color-calendar/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/mood-color-calendar/icons/apple-touch-icon.png" />
+    <title>감정 달력</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("mood-theme");
+          var dark =
+            theme === "dark" ||
+            (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.classList.add("dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", dark ? "#14110f" : "#f6f1e8");
+        } catch (error) {
+          /* keep the light paper if storage is blocked */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

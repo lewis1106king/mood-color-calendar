@@ -1,0 +1,242 @@
+[
+  {
+    "emotion": "joy",
+    "text": "동아리 공연이 잘 끝나 회원들과 오래 웃었다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "joy",
+    "text": "모의고사 등급표에서 내 이름이 빛나 보여 기뻤다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "joy",
+    "text": "친구가 몰래 챙긴 간식에 점심이 즐거웠다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "joy",
+    "text": "어려운 문제가 풀려 작게 미소가 났다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "joy",
+    "text": "가족 저녁이 맛있어서 식탁이 환했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "joy",
+    "text": "선생님이 과제 여백에 잘했다고 적어 주셨다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "joy",
+    "text": "비 그친 운동장이 반짝여 기분이 좋았다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "joy",
+    "text": "일찍 마친 숙제 덕에 신나게 산책을 나갔다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "calm",
+    "text": "창밖 은행잎이 다 져서 운동장이 고요하고 마음도 잔잔했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "calm",
+    "text": "예습을 끝내 두고 차를 마시니 오후가 편안했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "calm",
+    "text": "말없이 나란히 공부한 시간이 차분했다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "calm",
+    "text": "선선한 저녁 바람을 맞으며 천천히 집에 왔다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "calm",
+    "text": "할 일 목록이 비어 여유가 생겼다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "calm",
+    "text": "빗소리를 들으며 노트를 덮은 고요한 밤이었다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "calm",
+    "text": "다툼 없이 지나간 식사가 포근했다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "calm",
+    "text": "서두를 일 없는 일요일이 무난하고 평화로웠다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "sad",
+    "text": "전학 가는 친구의 빈자리가 하루 종일 쓸쓸했다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "sad",
+    "text": "낮은 점수 앞에 혼자 앉아 속상했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "sad",
+    "text": "취소된 소풍 안내를 읽고 허무했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "sad",
+    "text": "오래된 사진을 보다 눈시울이 뜨거워졌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "sad",
+    "text": "아무도 끼워 주지 않은 대화가 서운했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "sad",
+    "text": "버스 창에 기댄 채 눈물을 참았다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "sad",
+    "text": "이유 없이 울적한 날이라 말을 아꼈다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "sad",
+    "text": "그리운 노래가 나와 저녁이 침울했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "angry",
+    "text": "혼자 하게 된 팀 과제에 정말 화가 났다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "angry",
+    "text": "한 시간을 늦고도 사과가 없어 짜증이 났다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "angry",
+    "text": "내 문장을 그대로 베껴 분통이 터졌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "angry",
+    "text": "새치기 뒤에 모른 척하는 태도가 불쾌했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "angry",
+    "text": "편파적인 지적에 열이 올랐다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "angry",
+    "text": "가방을 숨긴 장난이 지나쳐 화가 치밀었다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "angry",
+    "text": "공정하지 않은 분배에 억울했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "angry",
+    "text": "무시하는 말투가 반복돼 부글거렸다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "anxious",
+    "text": "내일 면접 생각만 해도 손이 차가워졌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "anxious",
+    "text": "성적 공개 직전이라 가슴이 조여 왔다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "anxious",
+    "text": "준비 없는 발표 순서에 입안이 말랐다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "anxious",
+    "text": "답장 없는 화면을 반복해서 열어 초조했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "anxious",
+    "text": "결과 발표 전날이라 잠이 잘 안 왔다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "anxious",
+    "text": "처음 가는 장소라 조마조마했다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "anxious",
+    "text": "우산 없이 나갈까 봐 아침부터 걱정됐다",
+    "intensity": 0.28
+  },
+  {
+    "emotion": "anxious",
+    "text": "시간 안에 못 쓸까 봐 시계만 봤다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "flutter",
+    "text": "내일 소풍이라 잠들기 전부터 설렌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "flutter",
+    "text": "콘서트 예매가 되어 심장이 빨라졌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "flutter",
+    "text": "첫 무대 전날이라 가슴이 뛰었다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "flutter",
+    "text": "오래 못 본 친구와의 약속에 달력이 설레었다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "flutter",
+    "text": "좋아하는 사람이 이름을 불러 주어 귀가 뜨거워졌다",
+    "intensity": 0.9
+  },
+  {
+    "emotion": "flutter",
+    "text": "편지 봉투를 쥐고 두근거렸다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "flutter",
+    "text": "바다 가는 주말이 기다려 들떴다",
+    "intensity": 0.57
+  },
+  {
+    "emotion": "flutter",
+    "text": "작은 이벤트가 있어 금요일이 살짝 설렌다",
+    "intensity": 0.28
+  }
+]

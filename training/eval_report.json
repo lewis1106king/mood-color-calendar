@@ -1,0 +1,400 @@
+{
+  "arch": "linear",
+  "buckets": 4096,
+  "hidden": 0,
+  "keywordAlpha": 0.3,
+  "keywordTemperature": 0.8,
+  "validationMacroF1": {
+    "linear": 0.726,
+    "mlp": 0.7369,
+    "shipped": 0.7637
+  },
+  "counts": {
+    "train": 697,
+    "validation": 186,
+    "test": 96,
+    "challenge": 12,
+    "demo": 48
+  },
+  "labels": [
+    "joy",
+    "calm",
+    "sad",
+    "angry",
+    "anxious",
+    "flutter"
+  ],
+  "test": {
+    "split": "test",
+    "size": 96,
+    "model": {
+      "accuracy": 0.9688,
+      "macroF1": 0.9684
+    },
+    "keyword": {
+      "coverage": 0.5208,
+      "accuracyOnCovered": 1.0,
+      "macroF1OnCovered": 1.0
+    },
+    "shipped": {
+      "accuracy": 0.9688,
+      "macroF1": 0.9684,
+      "perClass": [
+        {
+          "label": "joy",
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333,
+          "support": 16
+        },
+        {
+          "label": "calm",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 16
+        },
+        {
+          "label": "sad",
+          "precision": 0.9412,
+          "recall": 1.0,
+          "f1": 0.9697,
+          "support": 16
+        },
+        {
+          "label": "angry",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 16
+        },
+        {
+          "label": "anxious",
+          "precision": 0.9412,
+          "recall": 1.0,
+          "f1": 0.9697,
+          "support": 16
+        },
+        {
+          "label": "flutter",
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1": 0.9375,
+          "support": 16
+        }
+      ],
+      "confusion": [
+        [
+          14,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          15
+        ]
+      ],
+      "intensityMae": 0.1035,
+      "intensityTierAccuracy": 0.8333
+    },
+    "mistakes": [
+      {
+        "text": "며칠째 막힌 수학이 풀려 책상을 가볍게 두드렸다",
+        "true": "joy",
+        "pred": "flutter",
+        "confidence": 0.2513
+      },
+      {
+        "text": "정리한 방 창으로 빛이 들어 기분이 맑아졌다",
+        "true": "joy",
+        "pred": "sad",
+        "confidence": 0.3184
+      },
+      {
+        "text": "별명으로 불린 순간 귀가 뜨거워졌다",
+        "true": "flutter",
+        "pred": "anxious",
+        "confidence": 0.5833
+      }
+    ]
+  },
+  "challenge": {
+    "split": "challenge",
+    "size": 12,
+    "model": {
+      "accuracy": 0.9167,
+      "macroF1": 0.9111
+    },
+    "keyword": {
+      "coverage": 0.9167,
+      "accuracyOnCovered": 0.8182,
+      "macroF1OnCovered": 0.8222
+    },
+    "shipped": {
+      "accuracy": 0.9167,
+      "macroF1": 0.9111,
+      "perClass": [
+        {
+          "label": "joy",
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        {
+          "label": "calm",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        {
+          "label": "sad",
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 2
+        },
+        {
+          "label": "angry",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        {
+          "label": "anxious",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        {
+          "label": "flutter",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        }
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "intensityMae": 0.1689,
+      "intensityTierAccuracy": 0.5833
+    },
+    "mistakes": [
+      {
+        "text": "울고 싶을 만큼 좋아서 눈물이 났다",
+        "true": "joy",
+        "pred": "sad",
+        "confidence": 0.8228
+      }
+    ]
+  },
+  "demo": {
+    "split": "demo",
+    "size": 48,
+    "model": {
+      "accuracy": 1.0,
+      "macroF1": 1.0
+    },
+    "keyword": {
+      "coverage": 0.75,
+      "accuracyOnCovered": 1.0,
+      "macroF1OnCovered": 1.0
+    },
+    "shipped": {
+      "accuracy": 1.0,
+      "macroF1": 1.0,
+      "perClass": [
+        {
+          "label": "joy",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        {
+          "label": "calm",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        {
+          "label": "sad",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        {
+          "label": "angry",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        {
+          "label": "anxious",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        },
+        {
+          "label": "flutter",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8
+        }
+      ],
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      ],
+      "intensityMae": 0.1147,
+      "intensityTierAccuracy": 0.7917
+    },
+    "mistakes": []
+  },
+  "notes": [
+    "Architecture, epoch count, and keyword alpha were chosen on cue-groups held out from fitting.",
+    "The shipped weights were refit on all training cues for that epoch count. Test, challenge, and demo lines were never fit or used for selection.",
+    "Challenge sentences are intentionally mixed and are not a gate."
+  ]
+}
